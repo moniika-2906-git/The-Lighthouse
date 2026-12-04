@@ -253,7 +253,6 @@ Special thanks to:
 
 # ⭐ Support
 
-If you like this project:
 
 - Give it a ⭐ on GitHub
 - Share it with others
